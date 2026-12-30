@@ -18,7 +18,7 @@ export default function Home() {
             </h1>
 
             <p>
-              Specialized systems engineering for industrial
+              Specialized systems engineering and service for industrial
               automation, CNC controls and machine modernization.
             </p>
 

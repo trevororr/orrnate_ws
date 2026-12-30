@@ -1,11 +1,19 @@
 import { EB_Garamond } from "next/font/google";
 import "./globals.css";
 import Navbar from "./navbar";
+import { Metadata } from "next";
 
 const garamond = EB_Garamond({
   subsets: ["latin"],
   variable: "--garamond",
 });
+
+ 
+export const metadata: Metadata = {
+  title: 'Orrnate Systems',
+  description: 'Industrial controls and automation consulting and services.',
+  metadataBase: new URL('https://orrnatesystems.com'),
+};
 
 export default function RootLayout({
   children,
