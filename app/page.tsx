@@ -22,14 +22,11 @@ export default function Home() {
               automation, CNC controls and machine modernization.
             </p>
 
-            <a className="button" href="#capabilities">
-              Explore our capabilities
-            </a>
           </div>
 
           <div className="hero-image">
             <Image
-              src="/cnc.jpg"
+              src="/control_cab.jpg"
               alt="Industrial CNC machinery"
               fill
               priority
@@ -68,24 +65,27 @@ export default function Home() {
         </section>
 
         <section id="about" className="about">
-          <h2>Proven machinery. Thoughtful engineering.</h2>
+          <h2>All about machinery. Thoughtful engineering.</h2>
 
           <p>
             Orrnate Systems specializes in practical engineering
             solutions for industrial machinery and manufacturing
-            control systems.
+            control systems. Currently based out of Hillsboro, Missouri;
+            our applicable fields are broad with over 3 years of heavy
+            experience in CNC machinery, motor, power, robotics, and automation systems.
           </p>
         </section>
 
         <section id="contact" className="contact">
           <h2>Let’s discuss your project.</h2>
-          <p>Contact information coming soon.</p>
+          <p><a href="mailto:contact@orrnatesystems.com">contact@orrnatesystems.com</a></p>
         </section>
       </main>
 
       <footer>
-        <span>Orrnate Systems</span>
-        <span>Industrial Controls & Automation</span>
+        <span>Orrnate Systems
+          &copy; 2026
+        </span>
       </footer>
     </>
   );

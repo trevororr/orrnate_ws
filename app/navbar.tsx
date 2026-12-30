@@ -5,7 +5,7 @@ export default function Navbar() {
     <header className="header">
         <a href="/">
           <Image
-            src="/logo.png"
+            src="/orrnate-logo.svg"
             alt="Orrnate Systems"
             width={220}
             height={85}
@@ -13,12 +13,12 @@ export default function Navbar() {
           />
         </a>
 
-        <nav>
+        {/* <nav>
           <a href="/">Home</a>
           <a href="#capabilities">Capabilities</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
-        </nav>
+        </nav> */}
     </header>
   );
 }

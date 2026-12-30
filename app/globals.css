@@ -172,6 +172,13 @@ h2 {
   padding: 70px 5%;
   max-width: 1440px;
   margin: auto;
+  background: #302920;
+  color: var(--cream);
+  border-top: 1px solid var(--border);
+}
+
+.contact p {
+  color: var(--cream);
 }
 
 /* Footer */
