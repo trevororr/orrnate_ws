@@ -78,7 +78,7 @@ export default function Home() {
 
         <section id="contact" className="contact">
           <h2>Let’s discuss your project.</h2>
-          <p><a href="mailto:contact@orrnatesystems.com">contact@orrnatesystems.com</a></p>
+          <p><a href="mailto:trevorjordanorr@gmail.com">trevorjordanorr@gmail.com</a></p>
         </section>
       </main>
 
