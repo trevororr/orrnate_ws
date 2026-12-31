@@ -158,23 +158,40 @@ h2 {
 /* About */
 
 .about {
-  padding: 80px 5%;
-  background: #302920;
-  color: var(--cream);
-}
-
-.about p {
-  max-width: 650px;
-  color: var(--cream);
-}
-
-.contact {
-  padding: 70px 5%;
-  max-width: 1440px;
+  padding: 50px 5% 80px;
   margin: auto;
   background: #302920;
   color: var(--cream);
+}
+
+.about div {
+  margin: auto;
+  max-width: 1440px;
+  padding: 0px 5%;
+}
+
+.about p {
+  max-width: 750px;
+  color: var(--cream);
+}
+
+.about li {
+  max-width: 750px;
+  color: var(--cream);
+  margin-bottom: 8px;
+}
+
+.contact {
+  padding: 50px 5%;
+  background: #302920;
+  color: var(--cream);
   border-top: 1px solid var(--border);
+}
+
+.contact div {
+  margin: auto;
+  max-width: 1440px;
+  padding: 0px 5%;
 }
 
 .contact p {
@@ -186,7 +203,7 @@ h2 {
 footer {
   display: flex;
   justify-content: space-between;
-  padding: 25px 5%;
+  padding: 25px 10%;
   border-top: 1px solid var(--border);
   font-size: 14px;
   color: var(--muted);

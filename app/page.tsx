@@ -19,7 +19,7 @@ export default function Home() {
 
             <p>
               Specialized systems engineering and service for industrial
-              automation, CNC controls and machine modernization.
+              automation, CNC controls, and machine modernization.
             </p>
 
           </div>
@@ -41,7 +41,7 @@ export default function Home() {
             <article>
               <h3>CNC Controls</h3>
               <p>
-                CNC diagnostics, programming, control retrofits
+                CNC diagnostics, programming, control retrofits,
                 and motion control systems.
               </p>
             </article>
@@ -49,7 +49,7 @@ export default function Home() {
             <article>
               <h3>Industrial Automation</h3>
               <p>
-                PLC programming, HMI development and industrial
+                PLC programming, HMI development, and industrial
                 control system integration.
               </p>
             </article>
@@ -58,32 +58,43 @@ export default function Home() {
               <h3>Machine Modernization</h3>
               <p>
                 Legacy control system upgrades, electrical
-                engineering and equipment restoration.
+                engineering, and equipment restoration.
               </p>
             </article>
           </div>
         </section>
 
         <section id="about" className="about">
+          <div>
           <h2>All about machinery. Thoughtful engineering.</h2>
-
           <p>
             Orrnate Systems specializes in practical engineering
             solutions for industrial machinery and manufacturing
             control systems. Currently based out of Hillsboro, Missouri;
             our applicable fields are broad with over 3 years of heavy
-            experience in CNC machinery, motor, power, robotics, and automation systems.
+            experience in CNC machinery, motor, power, robotics, and automation systems. Controls ecosystems included and not limited to:
           </p>
+          <ul>
+            <li>Fanuc</li>
+            <li>Automation Direct</li>
+            <li>CODESYS</li>
+            <li>Siemens</li>
+            <li>Rockwell Automation</li>
+            <li>Mitsubishi</li>
+          </ul>
+          </div>
         </section>
 
         <section id="contact" className="contact">
+          <div>
           <h2>Let’s discuss your project.</h2>
-          <p><a href="mailto:trevorjordanorr@gmail.com">trevorjordanorr@gmail.com</a></p>
+          <p><a href="mailto:torr@orrnatesystems.com">torr@orrnatesystems.com</a></p>
+          </div>
         </section>
       </main>
 
       <footer>
-        <span>Orrnate Systems
+        <span>Orrnate Systems LLC
           &copy; 2026
         </span>
       </footer>
